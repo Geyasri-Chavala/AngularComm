@@ -6,5 +6,31 @@ import { Component } from '@angular/core';
   styleUrls: ['./app.component.css']
 })
 export class AppComponent {
-  title = 'AngularComm';
+  
+
+
+StudentName = "Geya"; // Step 1
+StudentLocation = "India";
+StudentAge = 23;
+StudentDetails = {
+  MotherName : "Mommy",
+  FatherName : "Daddy"
+}
+Hobbies = ["Reading","Writing","Playing","Traveling"," Singing"];
+
+
+showStudentMessage(event:any, age:number,  name:String){
+  console.log(event);
+  console.log(age);
+  console.log(name);
+}
+
+  showStudentBooks(eventdeta:any){
+    console.log(eventdeta);
+
+  }
+
+
+
+
 }
